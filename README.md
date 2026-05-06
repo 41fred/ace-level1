@@ -86,6 +86,8 @@ A few phrases that work out of the box:
 | `what's the status` | `status-reporter` shows active priorities and blockers |
 | `consolidate my logs` | `session-logger` rolls temp logs into the monthly session log |
 | `weekly review` | `goals-weekly-review` collects KR actuals and drafts a CEO email |
+| `what should I work on` | `pm` triages your tasks into ready / blocked / needs-decision |
+| `find patterns` | `skill-mining` surfaces wins, friction, and SOP candidates from history |
 | `check my calendar` | `calendar-audit` reviews scheduled events and logs outcomes |
 | `set up VS Code` | `vscode-setup` walks you through editor configuration |
 
@@ -142,6 +144,8 @@ ace-level1/
 | `calendar-audit` | optional | Review calendar events (needs Google Workspace MCP) |
 | `goals-onboarding` | optional | Set up OKR YAML structure |
 | `goals-weekly-review` | optional | Weekly KR actuals + CEO narrative email |
+| `pm` | optional | Triage tasks into ready / blocked / needs-decision |
+| `skill-mining` | optional | Surface patterns — wins to repeat, friction to fix, SOP candidates |
 
 Read `.claude/agents/manifest.json` for the full inventory.
 
@@ -187,8 +191,22 @@ MIT. Use it, fork it, ship it.
 
 ## What's next
 
-- **Level 2** — dashboards + Telegram/Slack. Coming soon.
-- **Level 3** — database, multi-user interface, role-based access. Coming after.
+When you outgrow L1, one piece of infrastructure is open-sourced and ready today:
+
+### Schedule agents to run while you sleep — `claude-code-slack`
+
+[github.com/41fred/claude-code-slack](https://github.com/41fred/claude-code-slack)
+
+A Slack ↔ Claude Code bridge. Send a message in Slack → Claude Code runs in your repo → result posts back in Slack. Includes scheduled task support so agents like `skill-mining` and `goals-weekly-review` can run on cron without you opening the editor.
+
+Pairs with L1 — your repo doesn't have to change. The daemon executes against it.
+
+### Future versions
+
+- **Level 2** — dashboards + Telegram/Slack-native experience
+- **Level 3** — database, multi-user interface, role-based access
+
+Might release in future versions — stick around.
 
 ---
 

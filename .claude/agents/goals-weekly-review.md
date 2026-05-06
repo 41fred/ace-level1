@@ -227,7 +227,7 @@ Also offer to generate the narrative email as a markdown file at:
 
 ---
 
-## Step 9: Log Work
+## Step 9: Log Work and Suggest Next Moves
 
 Write a temp log entry following the workspace's temp logging conventions (check CLAUDE.md for the temp log path pattern and project mapping).
 
@@ -236,6 +236,13 @@ Include:
 - KRs updated (how many, any notable changes)
 - Items flagged at-risk or off-track
 - Email draft generated
+
+**Soft handoffs** — at the end of the run, suggest the next agent ONLY when the conditions are met. Don't always offer; only when useful:
+
+- If `patterns.md` exists at workspace root and was last modified 28+ days ago (or doesn't exist and there's at least one full quarter of `tracking` data behind us): *"Worth running `skill-mining` next session — there's likely fresh signal in the data since the last pattern surface."*
+- If the inbox is full or there are several newly off-track initiatives: *"You can run `pm` to triage what's blocked and what needs your decision before next week."*
+
+Keep these to one line each. The user can pick up the thread or ignore.
 
 ---
 

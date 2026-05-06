@@ -8,7 +8,7 @@
     },
     "optional": {
       "description": "Choose during setup based on your needs.",
-      "agents": ["calendar-audit", "goals-onboarding", "goals-weekly-review", "vscode-setup"]
+      "agents": ["calendar-audit", "goals-onboarding", "goals-weekly-review", "pm", "skill-mining", "vscode-setup"]
     },
     "onboarding": {
       "description": "Setup-time helpers. Run once.",
@@ -60,6 +60,16 @@
       "file": "goals-weekly-review.md",
       "mcp": [],
       "description": "Weekly OKR check-in — collect actuals, draft CEO narrative email"
+    },
+    "pm": {
+      "file": "pm.md",
+      "mcp": [],
+      "description": "Triage tasks into ready / blocked / needs-human-gate. Suggest who or what should do each."
+    },
+    "skill-mining": {
+      "file": "skill-mining.md",
+      "mcp": [],
+      "description": "Surface patterns from past work — wins to repeat, friction to fix, workflows to codify as SOPs"
     }
   }
 }
