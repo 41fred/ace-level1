@@ -63,7 +63,7 @@ Use TodoWrite to create this task list:
 Mark each task `in_progress` when you start it and `completed` when done. This checklist persists through the entire session — use it to stay on track. After completing each step, announce the next step.
 
 **IMPORTANT (multi-repo mode):** "Save my work" and "sync" mean FULL BI-DIRECTIONAL sync of ALL repos — not just repos with local changes. You MUST:
-1. Fetch + pull ALL repos listed in Project Locations (including sibling repos like Lunix, Shikohin, etc.)
+1. Fetch + pull ALL repos listed in the Project Locations table in CLAUDE.md
 2. Commit + push repos that have local changes
 3. Report incoming changes from ALL repos, even those you only pulled
 

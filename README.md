@@ -1,5 +1,7 @@
 # Ace Level 1
 
+![Ace Level 1 — a starter for your business brain. Human / Agent alignment for your business, built on Claude Code.](assets/social-preview.png)
+
 A starter workspace for running a team or company with Claude Code.
 
 You clone this repo, open it in Claude Code, type **`start here`**, and walk through a 10-minute setup. By the end you have a workspace that captures your work, tracks your goals, and saves itself to git on demand.

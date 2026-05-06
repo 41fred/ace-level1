@@ -6,13 +6,16 @@ Checks if any temp log exists for today. If not, the reminder is stronger.
 If one exists, gives a shorter nudge.
 """
 
+import os
 import subprocess
 import sys
 from datetime import date
 from pathlib import Path
 
 TODAY = date.today().isoformat()
-WORKSPACE_ROOT = Path(__file__).resolve().parent.parent
+# CLAUDE_PROJECT_DIR is set by Claude Code when running hooks. Fall back to
+# resolving from this script's location (../../ from .claude/hooks/).
+WORKSPACE_ROOT = Path(os.environ.get("CLAUDE_PROJECT_DIR") or Path(__file__).resolve().parent.parent.parent)
 TEMP_LOG_DIR = WORKSPACE_ROOT / "logs/temp"
 
 # Resolve GitHub username (cached to avoid repeated API calls)
