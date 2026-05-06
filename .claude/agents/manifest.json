@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "description": "Ace level-1 starter agents. Run start-here to install and configure.",
+  "categories": {
+    "default": {
+      "description": "Pre-selected during setup. Opt-out to skip.",
+      "agents": ["session-logger", "workspace-sync", "status-reporter"]
+    },
+    "optional": {
+      "description": "Choose during setup based on your needs.",
+      "agents": ["calendar-audit", "goals-onboarding", "goals-weekly-review", "vscode-setup"]
+    },
+    "onboarding": {
+      "description": "Setup-time helpers. Run once.",
+      "agents": ["system-overview", "start-here"]
+    }
+  },
+  "agents": {
+    "system-overview": {
+      "file": "system-overview.md",
+      "mcp": [],
+      "description": "Philosophical tour of Ace — the problem, the magic, the model, the agents, the result. Hands off to start-here for setup."
+    },
+    "start-here": {
+      "file": "start-here.md",
+      "mcp": [],
+      "description": "First-run setup — identity, agents, permission mode, MCP, goals"
+    },
+    "vscode-setup": {
+      "file": "vscode-setup.md",
+      "mcp": [],
+      "description": "Configure VS Code: extensions, improved workbench, permission layers"
+    },
+    "session-logger": {
+      "file": "session-logger.md",
+      "mcp": [],
+      "description": "Consolidate temp logs into official session logs"
+    },
+    "workspace-sync": {
+      "file": "workspace-sync.md",
+      "mcp": [],
+      "description": "Git operations through natural language (auto-consolidates temp logs first)"
+    },
+    "status-reporter": {
+      "file": "status-reporter.md",
+      "mcp": [],
+      "description": "Cross-project status dashboard"
+    },
+    "calendar-audit": {
+      "file": "calendar-audit.md",
+      "mcp": ["google-workspace"],
+      "description": "Review calendar events, log outcomes, reschedule"
+    },
+    "goals-onboarding": {
+      "file": "goals-onboarding.md",
+      "mcp": [],
+      "description": "Set up the OKR/goals YAML system for a project"
+    },
+    "goals-weekly-review": {
+      "file": "goals-weekly-review.md",
+      "mcp": [],
+      "description": "Weekly OKR check-in — collect actuals, draft CEO narrative email"
+    }
+  }
+}

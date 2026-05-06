@@ -1,0 +1,18 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local cache
+.claude_github_username
+
+# Editor
+.vscode/*.code-snippets
+.idea/
+
+# Logs (keep temp dir, ignore archive contents)
+logs/archive/*
+!logs/archive/.gitkeep
+
+# Node
+node_modules/
