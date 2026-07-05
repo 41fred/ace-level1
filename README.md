@@ -4,7 +4,7 @@
 
 A starter workspace for running a team or company with Claude Code.
 
-You clone this repo, open it in Claude Code, type **`start here`**, and walk through a 10-minute setup. By the end you have a workspace that captures your work, tracks your goals, and saves itself to git on demand.
+You clone this repo, open it in Claude Code, type **`start here`**, and the built-in onboarding agent walks you through a 10-minute setup. By the end you have a workspace that captures your work, tracks your goals, and saves itself to git on demand.
 
 This is the entry point for the Ace system — the no-frills version. Bring your code or your business operations into this repo, and Claude meets you where you work.
 
@@ -26,22 +26,26 @@ This is the entry point for the Ace system — the no-frills version. Bring your
 
 ## Getting started
 
-### 1. Clone
+### 1. Open VS Code
 
-```bash
-git clone https://github.com/41fred/ace-level1.git my-workspace
-cd my-workspace
+If you don't have it yet, grab it at https://code.visualstudio.com — Cursor, Antigravity, and VSCodium also work.
+
+### 2. Clone the repo, no terminal needed
+
+On the VS Code welcome screen, choose **Clone Git Repository**, paste this URL, and pick a folder:
+
 ```
-
-### 2. Open in VS Code
-
-```bash
-code level1.code-workspace
+https://github.com/41fred/ace-level1.git
 ```
 
 VS Code will offer to install the recommended extensions — say yes. The Claude Code extension is the important one.
 
-If you don't have VS Code yet, grab it at https://code.visualstudio.com — Cursor, Windsurf, and VSCodium also work.
+Prefer the terminal? Same result:
+
+```bash
+git clone https://github.com/41fred/ace-level1.git my-workspace
+cd my-workspace && code level1.code-workspace
+```
 
 ### 3. Optional but recommended — get the tour first
 
@@ -63,7 +67,7 @@ In the Claude Code chat panel, type:
 start here
 ```
 
-Claude walks you through:
+That wakes the built-in **onboarding agent**, which walks you through:
 
 - Identity (your GitHub username, name, git config)
 - Which agents to keep active
